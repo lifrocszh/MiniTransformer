@@ -1,0 +1,16 @@
+seed: 42
+device: auto
+tokenizer_dir: data/tokenizer
+model_config: configs/model_base.yaml
+checkpoint_path: checkpoints/pretrain/final.pt
+train_path: data/sft/train.jsonl
+val_path: data/sft/val.jsonl
+output_dir: checkpoints/sft
+max_seq_len: 1024
+micro_batch_size: 2
+grad_accum_steps: 8
+epochs: 2
+lr: 0.0001
+weight_decay: 0.01
+grad_clip: 1.0
+bf16: true

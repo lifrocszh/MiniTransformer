@@ -1,0 +1,17 @@
+seed: 42
+device: auto
+tokenizer_dir: data/tokenizer
+model_config: configs/model_base.yaml
+checkpoint_path: checkpoints/sft/final.pt
+train_path: data/grpo/train.jsonl
+val_path: data/grpo/val.jsonl
+output_dir: checkpoints/grpo
+max_prompt_len: 512
+max_completion_len: 256
+use_lora: false
+group_size: 4
+epochs: 1
+lr: 0.00005
+weight_decay: 0.0
+kl_beta: 0.001
+use_trl: true

@@ -1,0 +1,9 @@
+torch>=2.2
+pyyaml>=6.0
+tokenizers>=0.15
+datasets>=2.18
+tqdm>=4.66
+numpy>=1.26
+trl>=0.17
+transformers>=4.48
+peft>=0.14

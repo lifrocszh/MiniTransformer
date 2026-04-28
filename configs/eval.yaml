@@ -1,0 +1,9 @@
+seed: 42
+device: auto
+tokenizer_dir: data/tokenizer
+model_config: configs/model_base.yaml
+checkpoint_path: checkpoints/grpo/final.pt
+eval_path: data/grpo/val.jsonl
+max_prompt_len: 512
+max_new_tokens: 256
+temperature: 0.0

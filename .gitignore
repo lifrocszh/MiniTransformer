@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+checkpoints/*
+!checkpoints/.gitkeep
+
+data/pretrain/*
+!data/pretrain/.gitkeep
+data/tokenizer/*
+!data/tokenizer/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+reports/figures/*
+!reports/figures/.gitkeep

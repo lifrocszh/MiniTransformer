@@ -1,0 +1,11 @@
+vocab_size: 24000
+max_seq_len: 1024
+n_layers: 8
+d_model: 384
+n_q_heads: 6
+n_kv_heads: 2
+ffn_mult: 4
+dropout: 0.0
+rope_base: 10000
+rms_norm_eps: 1.0e-5
+tie_embeddings: true
